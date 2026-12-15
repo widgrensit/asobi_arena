@@ -25,6 +25,7 @@
     ]},
     {kura, [
         {repo, asobi_repo},
+        {backend, kura_backend_postgres},
         {host, "localhost"},
         {port, 5436},
         {database, "asobi_arena_dev"},
@@ -34,6 +35,7 @@
     ]},
     {shigoto, [
         {pool, asobi_repo},
+        {workers, [asobi_broadcast_worker]},
         {poll_interval, 500},
         {queues, [
             {~"default", 10}
